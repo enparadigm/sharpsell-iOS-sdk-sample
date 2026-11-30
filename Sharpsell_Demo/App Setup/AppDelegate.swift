@@ -7,7 +7,6 @@
 
 import UIKit
 import AVFoundation
-import SharpsellCore
 import app_links
 
 //import Firebase

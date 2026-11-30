@@ -6,8 +6,8 @@
 //
 
 import UIKit
+import Flutter
 import AVFoundation
-import SharpsellCore
 
 enum ContentType: String{
     case presentation
