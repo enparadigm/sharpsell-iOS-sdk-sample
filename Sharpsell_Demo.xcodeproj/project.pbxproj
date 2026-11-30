@@ -7,9 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		A2CC4627D03E2AAB23D1EE9C /* LogHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5720F75664926F2DDF3793E /* LogHelper.swift */; };
-		BDD49F352E024842E50E1E3F /* FlutterNativeIntegration in Frameworks */ = {isa = PBXBuildFile; productRef = 5EE7E24793F0B78210353F10 /* FlutterNativeIntegration */; };
-		C68987419D1C128FA18F9709 /* SharpsellWrapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 183893CA53A972C8DA5BA542 /* SharpsellWrapper.swift */; };
+		BEC2F600815835629F1137EA /* SharpsellCore in Frameworks */ = {isa = PBXBuildFile; productRef = D42C3FE6584FFA4AF242BE83 /* SharpsellCore */; };
 		D8608B0F27CD182800E36B26 /* CockpitViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8608AF527CD182800E36B26 /* CockpitViewController.swift */; };
 		D8608B1027CD182800E36B26 /* CockpitModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8608AF827CD182800E36B26 /* CockpitModel.swift */; };
 		D8608B1127CD182800E36B26 /* CommonTableCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8608AFC27CD182800E36B26 /* CommonTableCell.swift */; };
@@ -25,7 +23,6 @@
 		D8E2AF2E2CA6D541008E0D10 /* CustomURLTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = D8E2AF2C2CA6D4D5008E0D10 /* CustomURLTableViewCell.xib */; };
 		D8E2AF2F2CA6D543008E0D10 /* CustomURLTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8E2AF2D2CA6D4D5008E0D10 /* CustomURLTableViewCell.swift */; };
 		D8E2AF312CA6DFDA008E0D10 /* CustomRouteUrl.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8E2AF302CA6DFDA008E0D10 /* CustomRouteUrl.swift */; };
-		E3D6E28C920A0C5487584915 /* SharpsellCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 937DE3A71032FC44CEFC5A20 /* SharpsellCore.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -42,9 +39,6 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		183893CA53A972C8DA5BA542 /* SharpsellWrapper.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SharpsellWrapper.swift; path = ../SharpsellCore/Sources/SharpsellCore/SharpsellWrapper.swift; sourceTree = SOURCE_ROOT; };
-		937DE3A71032FC44CEFC5A20 /* SharpsellCore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SharpsellCore.swift; path = ../SharpsellCore/Sources/SharpsellCore/SharpsellCore.swift; sourceTree = SOURCE_ROOT; };
-		D5720F75664926F2DDF3793E /* LogHelper.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LogHelper.swift; path = ../SharpsellCore/Sources/SharpsellCore/LogHelper.swift; sourceTree = SOURCE_ROOT; };
 		D8608ADB27CD17D300E36B26 /* Sharpsell_Demo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Sharpsell_Demo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D8608AEC27CD17D400E36B26 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		D8608AF527CD182800E36B26 /* CockpitViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CockpitViewController.swift; sourceTree = "<group>"; };
@@ -71,23 +65,13 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				BDD49F352E024842E50E1E3F /* FlutterNativeIntegration in Frameworks */,
+				BEC2F600815835629F1137EA /* SharpsellCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		86F7AFA9570855794A37BE0F /* SharpsellCore */ = {
-			isa = PBXGroup;
-			children = (
-				D5720F75664926F2DDF3793E /* LogHelper.swift */,
-				937DE3A71032FC44CEFC5A20 /* SharpsellCore.swift */,
-				183893CA53A972C8DA5BA542 /* SharpsellWrapper.swift */,
-			);
-			name = SharpsellCore;
-			sourceTree = "<group>";
-		};
 		D84C86E6293F013F00597B50 /* Packages */ = {
 			isa = PBXGroup;
 			children = (
@@ -109,7 +93,6 @@
 				D8608ADD27CD17D300E36B26 /* Sharpsell_Demo */,
 				D8608ADC27CD17D300E36B26 /* Products */,
 				D8608B1B27CD184A00E36B26 /* Frameworks */,
-				86F7AFA9570855794A37BE0F /* SharpsellCore */,
 			);
 			sourceTree = "<group>";
 		};
@@ -301,7 +284,6 @@
 				D8608AD827CD17D300E36B26 /* Frameworks */,
 				D8608AD927CD17D300E36B26 /* Resources */,
 				D8167B252B87265400CC870B /* Embed Frameworks */,
-				028F7EFCCD91C5FD66FC1569 /* Flutter Assemble */,
 			);
 			buildRules = (
 			);
@@ -309,7 +291,7 @@
 			);
 			name = Sharpsell_Demo;
 			packageProductDependencies = (
-				5EE7E24793F0B78210353F10 /* FlutterNativeIntegration */,
+				D42C3FE6584FFA4AF242BE83 /* SharpsellCore */,
 			);
 			productName = Sharpsell_Demo;
 			productReference = D8608ADB27CD17D300E36B26 /* Sharpsell_Demo.app */;
@@ -340,7 +322,7 @@
 			);
 			mainGroup = D8608AD227CD17D300E36B26;
 			packageReferences = (
-				D8BB24C62DEEE103002E4E3E /* XCLocalSwiftPackageReference "FlutterNativeIntegration" */,
+				274BDC69CF76ECCF2B66948B /* XCLocalSwiftPackageReference "SharpsellCore" */,
 			);
 			productRefGroup = D8608ADC27CD17D300E36B26 /* Products */;
 			projectDirPath = "";
@@ -367,29 +349,6 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		028F7EFCCD91C5FD66FC1569 /* Flutter Assemble */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"$(FLUTTER_SWIFT_PACKAGE_OUTPUT)/Scripts/FlutterAssembleInputs.xcfilelist",
-			);
-			inputPaths = (
-			);
-			name = "Flutter Assemble";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "/bin/sh \"$FLUTTER_SWIFT_PACKAGE_OUTPUT/Scripts/flutter_integration.sh\" assemble";
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
 		D8608AD727CD17D300E36B26 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -404,9 +363,6 @@
 				D8608B0F27CD182800E36B26 /* CockpitViewController.swift in Sources */,
 				D8E2AF312CA6DFDA008E0D10 /* CustomRouteUrl.swift in Sources */,
 				D8608B1027CD182800E36B26 /* CockpitModel.swift in Sources */,
-				A2CC4627D03E2AAB23D1EE9C /* LogHelper.swift in Sources */,
-				E3D6E28C920A0C5487584915 /* SharpsellCore.swift in Sources */,
-				C68987419D1C128FA18F9709 /* SharpsellWrapper.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -547,7 +503,6 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				EXCLUDED_ARCHS = "";
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = arm64;
-				FLUTTER_SWIFT_PACKAGE_OUTPUT = "$(SRCROOT)/../SharpsellCore/SwiftPackages";
 				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Sharpsell_Demo/Info.plist;
@@ -598,7 +553,6 @@
 				ENABLE_BITCODE = NO;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				EXCLUDED_ARCHS = "";
-				FLUTTER_SWIFT_PACKAGE_OUTPUT = "$(SRCROOT)/../SharpsellCore/SwiftPackages";
 				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Sharpsell_Demo/Info.plist;
@@ -658,18 +612,18 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		D8BB24C62DEEE103002E4E3E /* XCLocalSwiftPackageReference "FlutterNativeIntegration" */ = {
+		274BDC69CF76ECCF2B66948B /* XCLocalSwiftPackageReference "SharpsellCore" */ = {
 			isa = XCLocalSwiftPackageReference;
-			name = FlutterNativeIntegration;
-			relativePath = ../SharpsellCore/SwiftPackages/FlutterNativeIntegration;
+			name = SharpsellCore;
+			relativePath = ../SharpsellCore;
 		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		5EE7E24793F0B78210353F10 /* FlutterNativeIntegration */ = {
+		D42C3FE6584FFA4AF242BE83 /* SharpsellCore */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = D8BB24C62DEEE103002E4E3E /* XCLocalSwiftPackageReference "FlutterNativeIntegration" */;
-			productName = FlutterNativeIntegration;
+			package = 274BDC69CF76ECCF2B66948B /* XCLocalSwiftPackageReference "SharpsellCore" */;
+			productName = SharpsellCore;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

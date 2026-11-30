@@ -7,6 +7,7 @@
 
 import UIKit
 import AVFoundation
+import SharpsellCore
 //import moengage_flutter
 //import MoEngageSDK
 
