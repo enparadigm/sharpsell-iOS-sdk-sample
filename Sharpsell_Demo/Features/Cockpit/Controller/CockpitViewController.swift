@@ -7,7 +7,6 @@
 
 import UIKit
 import Flutter
-import SharpsellCore
 import AVFoundation
 
 enum ContentType: String{
